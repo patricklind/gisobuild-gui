@@ -1,4 +1,4 @@
-FROM python:3.12-alpine@sha256:b64631e04e4920160c50fbe8d8df828f7f35f06f425cb44aa09bca53e708a35a
+FROM python:3.13-alpine@sha256:758d04216452bb905dc25d2c34792b88c111eb4306b754a4cabb655293fca8a5
 
 # rpm is used read-only, via `rpm -qp --requires/--provides --nosignature`, to
 # read an uploaded RPM's own dependency metadata for the pre-build dependency
